@@ -18,7 +18,7 @@ def snapshot(token,host):
     expire()
     q=Q[S['index']]
     reveal=S['phase'] in ('reveal','board','finish')
-    d=dict(index=S['index'],total=len(Q),phase=S['phase'],deadline=S['deadline'],now=time.time(),round=q['round'],count=len(S['players']),answered=len(S['answers']),players=[v['name'] for v in S['players'].values()])
+    d=dict(hostAuthorized=host,index=S['index'],total=len(Q),phase=S['phase'],deadline=S['deadline'],now=time.time(),round=q['round'],count=len(S['players']),answered=len(S['answers']),players=[v['name'] for v in S['players'].values()])
     if S['phase'] in ('open','closed','reveal','board','finish'):d.update(prompt=q['prompt'],options=q['options'])
     if reveal or host:d.update(song=q,correct=q['correct'])
     if host:d['next_song']=Q[S['index']+1] if S['index']+1<len(Q) else None
@@ -76,5 +76,5 @@ if __name__=='__main__':
     try:sock.connect(('192.0.2.1',80));ip=sock.getsockname()[0]
     except OSError:ip='127.0.0.1'
     finally:sock.close()
-    print(f'VÆRT: http://{ip}:{port}/?view=host&key={KEY}\nGÆSTER: http://{ip}:{port}/?view=player\nTV: http://{ip}:{port}/?view=screen',flush=True)
+    print(f'VÆRT: http://{ip}:{port}/?view=host\nGÆSTER: http://{ip}:{port}/?view=player\nTV: http://{ip}:{port}/?view=screen',flush=True)
     ThreadingHTTPServer(('0.0.0.0',port),H).serve_forever()
