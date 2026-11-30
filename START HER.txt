@@ -1,0 +1,4 @@
+VERSION 1.1 – iPad + telefoner, intet TV nødvendigt.
+Online: Deploy Dockerfile hos en hostingudbyder med HTTPS og vedvarende disk. Indstil HOST_KEY til en lang hemmelig nøgle og PUBLIC_URL til den offentlige HTTPS-adresse. Serveren bruger state.json i appmappen; denne mappe skal være vedvarende for at bevare point ved genstart. Brug én serverinstans. Vært: PUBLIC_URL/?view=host&key=DIN_NØGLE. Gæster: PUBLIC_URL/?view=player. Åbn værtslink i Safari på iPad, print QR fra lobbyen. Hold værtslink privat. Hosting er ikke oprettet endnu.
+Lokal test: På computer med Python 3.10+ kør python -m pip install -r requirements.txt og python server.py. Åbn de viste links på samme Wi-Fi. Tillad firewall på privat netværk. Brug iPad som vært og telefoner som gæster. 
+Afspil musik separat, åbn spørgsmål, vent på alle svar eller 20 sekunder, afslør facit. Efter hver sjette sang skal værten vise pointtavlen inden næste sang. Finalen giver dobbeltpoint.

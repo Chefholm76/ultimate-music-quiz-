@@ -1,0 +1,506 @@
+[
+  {
+    "artist": "Michael Jackson",
+    "title": "Billie Jean",
+    "year": 1983,
+    "prompt": "Hvem er kunstneren?",
+    "options": [
+      "Eurythmics",
+      "The Killers",
+      "Michael Jackson",
+      "Aqua"
+    ],
+    "correct": 2,
+    "round": "Legendariske introer"
+  },
+  {
+    "artist": "Nirvana",
+    "title": "Smells Like Teen Spirit",
+    "year": 1991,
+    "prompt": "Hvad hedder sangen?",
+    "options": [
+      "Sleeping My Day Away",
+      "Hips Don't Lie",
+      "Smells Like Teen Spirit",
+      "Midt om natten"
+    ],
+    "correct": 2,
+    "round": "Legendariske introer"
+  },
+  {
+    "artist": "The Killers",
+    "title": "Mr. Brightside",
+    "year": 2003,
+    "prompt": "Hvilket år udkom singlen?",
+    "options": [
+      "2000",
+      "2005",
+      "2001",
+      "2003"
+    ],
+    "correct": 3,
+    "round": "Legendariske introer"
+  },
+  {
+    "artist": "Europe",
+    "title": "The Final Countdown",
+    "year": 1986,
+    "prompt": "Hvem er kunstneren?",
+    "options": [
+      "Europe",
+      "Shakira feat. Wyclef Jean",
+      "Bryan Adams",
+      "Queen"
+    ],
+    "correct": 0,
+    "round": "Legendariske introer"
+  },
+  {
+    "artist": "Backstreet Boys",
+    "title": "Everybody (Backstreet's Back)",
+    "year": 1997,
+    "prompt": "Hvad hedder sangen?",
+    "options": [
+      "...Baby One More Time",
+      "Everybody (Backstreet's Back)",
+      "Billie Jean",
+      "Engel"
+    ],
+    "correct": 1,
+    "round": "Legendariske introer"
+  },
+  {
+    "artist": "Lady Gaga",
+    "title": "Poker Face",
+    "year": 2008,
+    "prompt": "Hvilket år udkom singlen?",
+    "options": [
+      "2007",
+      "2005",
+      "2006",
+      "2008"
+    ],
+    "correct": 3,
+    "round": "Legendariske introer"
+  },
+  {
+    "artist": "Kim Larsen",
+    "title": "Midt om natten",
+    "year": 1983,
+    "prompt": "Hvem er kunstneren?",
+    "options": [
+      "The Black Eyed Peas",
+      "Kim Larsen",
+      "Kings of Leon",
+      "The Killers"
+    ],
+    "correct": 1,
+    "round": "Danske klassikere"
+  },
+  {
+    "artist": "D-A-D",
+    "title": "Sleeping My Day Away",
+    "year": 1989,
+    "prompt": "Hvad hedder sangen?",
+    "options": [
+      "Wannabe",
+      "Sleeping My Day Away",
+      "Rhythm Is a Dancer",
+      "Poker Face"
+    ],
+    "correct": 1,
+    "round": "Danske klassikere"
+  },
+  {
+    "artist": "Aqua",
+    "title": "Barbie Girl",
+    "year": 1997,
+    "prompt": "Hvilket år udkom singlen?",
+    "options": [
+      "1994",
+      "1997",
+      "1999",
+      "2000"
+    ],
+    "correct": 1,
+    "round": "Danske klassikere"
+  },
+  {
+    "artist": "Thomas Helmig",
+    "title": "Stupid Man",
+    "year": 1994,
+    "prompt": "Hvem er kunstneren?",
+    "options": [
+      "Thomas Helmig",
+      "Spice Girls",
+      "Queen",
+      "Kim Larsen"
+    ],
+    "correct": 0,
+    "round": "Danske klassikere"
+  },
+  {
+    "artist": "Nik & Jay",
+    "title": "Hot!",
+    "year": 2002,
+    "prompt": "Hvad hedder sangen?",
+    "options": [
+      "Hot!",
+      "I Gotta Feeling",
+      "Take On Me",
+      "Engel"
+    ],
+    "correct": 0,
+    "round": "Danske klassikere"
+  },
+  {
+    "artist": "Rasmus Seebach",
+    "title": "Engel",
+    "year": 2009,
+    "prompt": "Hvilket år udkom singlen?",
+    "options": [
+      "2006",
+      "2007",
+      "2009",
+      "2012"
+    ],
+    "correct": 2,
+    "round": "Danske klassikere"
+  },
+  {
+    "artist": "Bon Jovi",
+    "title": "Livin' on a Prayer",
+    "year": 1986,
+    "prompt": "Hvem er kunstneren?",
+    "options": [
+      "Spice Girls",
+      "Queen",
+      "Bon Jovi",
+      "Eurythmics"
+    ],
+    "correct": 2,
+    "round": "Rocklegender"
+  },
+  {
+    "artist": "Oasis",
+    "title": "Wonderwall",
+    "year": 1995,
+    "prompt": "Hvad hedder sangen?",
+    "options": [
+      "Mr. Brightside",
+      "Lose Yourself",
+      "Wonderwall",
+      "I Wanna Dance with Somebody"
+    ],
+    "correct": 2,
+    "round": "Rocklegender"
+  },
+  {
+    "artist": "Coldplay",
+    "title": "Viva la Vida",
+    "year": 2008,
+    "prompt": "Hvilket år udkom singlen?",
+    "options": [
+      "2008",
+      "2007",
+      "2010",
+      "2006"
+    ],
+    "correct": 0,
+    "round": "Rocklegender"
+  },
+  {
+    "artist": "Queen",
+    "title": "I Want to Break Free",
+    "year": 1984,
+    "prompt": "Hvem er kunstneren?",
+    "options": [
+      "Queen",
+      "Aqua",
+      "Kings of Leon",
+      "Thomas Helmig"
+    ],
+    "correct": 0,
+    "round": "Rocklegender"
+  },
+  {
+    "artist": "Blur",
+    "title": "Song 2",
+    "year": 1997,
+    "prompt": "Hvad hedder sangen?",
+    "options": [
+      "Lose Yourself",
+      "Take On Me",
+      "Song 2",
+      "...Baby One More Time"
+    ],
+    "correct": 2,
+    "round": "Rocklegender"
+  },
+  {
+    "artist": "Kings of Leon",
+    "title": "Sex on Fire",
+    "year": 2008,
+    "prompt": "Hvilket år udkom singlen?",
+    "options": [
+      "2010",
+      "2008",
+      "2011",
+      "2005"
+    ],
+    "correct": 1,
+    "round": "Rocklegender"
+  },
+  {
+    "artist": "Eurythmics",
+    "title": "Sweet Dreams (Are Made of This)",
+    "year": 1983,
+    "prompt": "Hvem er kunstneren?",
+    "options": [
+      "Eurythmics",
+      "Britney Spears",
+      "Backstreet Boys",
+      "Spice Girls"
+    ],
+    "correct": 0,
+    "round": "Dancefloor Classics"
+  },
+  {
+    "artist": "Snap!",
+    "title": "Rhythm Is a Dancer",
+    "year": 1992,
+    "prompt": "Hvad hedder sangen?",
+    "options": [
+      "Billie Jean",
+      "Cotton Eye Joe",
+      "Song 2",
+      "Rhythm Is a Dancer"
+    ],
+    "correct": 3,
+    "round": "Dancefloor Classics"
+  },
+  {
+    "artist": "Haddaway",
+    "title": "What Is Love",
+    "year": 1993,
+    "prompt": "Hvilket år udkom singlen?",
+    "options": [
+      "1990",
+      "1993",
+      "1996",
+      "1992"
+    ],
+    "correct": 1,
+    "round": "Dancefloor Classics"
+  },
+  {
+    "artist": "Whitney Houston",
+    "title": "I Wanna Dance with Somebody",
+    "year": 1987,
+    "prompt": "Hvem er kunstneren?",
+    "options": [
+      "Blur",
+      "Whitney Houston",
+      "Michael Jackson",
+      "Rick Astley"
+    ],
+    "correct": 1,
+    "round": "Dancefloor Classics"
+  },
+  {
+    "artist": "Beyoncé feat. Jay-Z",
+    "title": "Crazy in Love",
+    "year": 2003,
+    "prompt": "Hvad hedder sangen?",
+    "options": [
+      "Like a Prayer",
+      "Crazy in Love",
+      "Livin' on a Prayer",
+      "Rhythm Is a Dancer"
+    ],
+    "correct": 1,
+    "round": "Dancefloor Classics"
+  },
+  {
+    "artist": "The Black Eyed Peas",
+    "title": "I Gotta Feeling",
+    "year": 2009,
+    "prompt": "Hvilket år udkom singlen?",
+    "options": [
+      "2006",
+      "2009",
+      "2011",
+      "2012"
+    ],
+    "correct": 1,
+    "round": "Dancefloor Classics"
+  },
+  {
+    "artist": "a-ha",
+    "title": "Take On Me",
+    "year": 1985,
+    "prompt": "Hvem er kunstneren?",
+    "options": [
+      "Snap!",
+      "The Black Eyed Peas",
+      "a-ha",
+      "D-A-D"
+    ],
+    "correct": 2,
+    "round": "Musikalsk tidsrejse"
+  },
+  {
+    "artist": "Spice Girls",
+    "title": "Wannabe",
+    "year": 1996,
+    "prompt": "Hvad hedder sangen?",
+    "options": [
+      "Hey Ya!",
+      "Everybody (Backstreet's Back)",
+      "Wannabe",
+      "Poker Face"
+    ],
+    "correct": 2,
+    "round": "Musikalsk tidsrejse"
+  },
+  {
+    "artist": "Eminem",
+    "title": "Lose Yourself",
+    "year": 2002,
+    "prompt": "Hvilket år udkom singlen?",
+    "options": [
+      "2004",
+      "2000",
+      "2002",
+      "2001"
+    ],
+    "correct": 2,
+    "round": "Musikalsk tidsrejse"
+  },
+  {
+    "artist": "Bryan Adams",
+    "title": "Summer of '69",
+    "year": 1984,
+    "prompt": "Hvem er kunstneren?",
+    "options": [
+      "Bryan Adams",
+      "Snap!",
+      "Spice Girls",
+      "The Black Eyed Peas"
+    ],
+    "correct": 0,
+    "round": "Musikalsk tidsrejse"
+  },
+  {
+    "artist": "Britney Spears",
+    "title": "...Baby One More Time",
+    "year": 1998,
+    "prompt": "Hvad hedder sangen?",
+    "options": [
+      "I Want to Break Free",
+      "Viva la Vida",
+      "Sleeping My Day Away",
+      "...Baby One More Time"
+    ],
+    "correct": 3,
+    "round": "Musikalsk tidsrejse"
+  },
+  {
+    "artist": "Rihanna feat. Jay-Z",
+    "title": "Umbrella",
+    "year": 2007,
+    "prompt": "Hvilket år udkom singlen?",
+    "options": [
+      "2005",
+      "2010",
+      "2007",
+      "2009"
+    ],
+    "correct": 2,
+    "round": "Musikalsk tidsrejse"
+  },
+  {
+    "artist": "Rick Astley",
+    "title": "Never Gonna Give You Up",
+    "year": 1987,
+    "prompt": "Hvem er kunstneren?",
+    "options": [
+      "Coldplay",
+      "Backstreet Boys",
+      "Europe",
+      "Rick Astley"
+    ],
+    "correct": 3,
+    "round": "Den store nytårsfinale"
+  },
+  {
+    "artist": "Robbie Williams",
+    "title": "Angels",
+    "year": 1997,
+    "prompt": "Hvad hedder sangen?",
+    "options": [
+      "Like a Prayer",
+      "I Want to Break Free",
+      "Angels",
+      "Sex on Fire"
+    ],
+    "correct": 2,
+    "round": "Den store nytårsfinale"
+  },
+  {
+    "artist": "Outkast",
+    "title": "Hey Ya!",
+    "year": 2003,
+    "prompt": "Hvilket år udkom singlen?",
+    "options": [
+      "2003",
+      "2005",
+      "2004",
+      "2006"
+    ],
+    "correct": 0,
+    "round": "Den store nytårsfinale"
+  },
+  {
+    "artist": "Madonna",
+    "title": "Like a Prayer",
+    "year": 1989,
+    "prompt": "Hvem er kunstneren?",
+    "options": [
+      "Madonna",
+      "Bryan Adams",
+      "Bon Jovi",
+      "Kim Larsen"
+    ],
+    "correct": 0,
+    "round": "Den store nytårsfinale"
+  },
+  {
+    "artist": "Rednex",
+    "title": "Cotton Eye Joe",
+    "year": 1994,
+    "prompt": "Hvad hedder sangen?",
+    "options": [
+      "Midt om natten",
+      "The Final Countdown",
+      "Umbrella",
+      "Cotton Eye Joe"
+    ],
+    "correct": 3,
+    "round": "Den store nytårsfinale"
+  },
+  {
+    "artist": "Shakira feat. Wyclef Jean",
+    "title": "Hips Don't Lie",
+    "year": 2006,
+    "prompt": "Hvilket år udkom singlen?",
+    "options": [
+      "2006",
+      "2008",
+      "2004",
+      "2003"
+    ],
+    "correct": 0,
+    "round": "Den store nytårsfinale"
+  }
+]
