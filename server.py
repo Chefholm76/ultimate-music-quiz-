@@ -17,13 +17,14 @@ def expire():
 def snapshot(token,host):
     expire()
     q=Q[S['index']]
-    reveal=S['phase'] in ('reveal','board','finish')
+    reveal=S['phase'] in ('reveal','finish')
     d=dict(hostAuthorized=host,index=S['index'],total=len(Q),phase=S['phase'],deadline=S['deadline'],now=time.time(),round=q['round'],count=len(S['players']),answered=len(S['answers']),players=[v['name'] for v in S['players'].values()])
     if S['phase'] in ('open','closed','reveal','board','finish'):d.update(prompt=q['prompt'],options=q['options'])
     if reveal or host:d.update(song=q,correct=q['correct'])
     if host:d['next_song']=Q[S['index']+1] if S['index']+1<len(Q) else None
-    if reveal or host:d['board']=sorted(S['players'].values(),key=lambda x:-x['score'])
-    if token in S['players']:d.update(me={'name':S['players'][token]['name'],'score':S['players'][token]['score']-(S['answers'].get(token,{}).get('points',0) if not reveal else 0)},answer=S['answers'].get(token) if reveal else ({'choice':S['answers'][token]['choice']} if token in S['answers'] else None))
+    if S['phase']=='finish':d['board']=sorted(S['players'].values(),key=lambda x:-x['score'])
+    if token in S['players']:d.update(me={'name':S['players'][token]['name'], **({'score':S['players'][token]['score']} if S['phase']=='finish' else {})},answer={'choice':S['answers'][token]['choice']} if token in S['answers'] and not reveal else None)
+    if S['phase']=='reveal':d['facit']=Q
     return d
 class H(BaseHTTPRequestHandler):
     def send(self,data,status=200,typ='application/json'):
@@ -52,19 +53,20 @@ class H(BaseHTTPRequestHandler):
                     if t not in S['players'] or S['phase']!='open' or t in S['answers'] or d.get('index')!=S['index']:raise ValueError('Svaret kan ikke registreres.')
                     choice=d.get('choice')
                     if type(choice)!=int or not 0<=choice<4:raise ValueError('Ugyldigt svar.')
-                    points=round(700+300*max(0,min(1,(S['deadline']-time.time())/20))) if choice==Q[S['index']]['correct'] else 0
-                    if S['index']>=30:points*=2
+                    correct=Q[S['index']]['correct']
+                    points=0
+                    if choice==correct:
+                        points=1+int(not any(v['choice']==correct for v in S['answers'].values()))
                     S['answers'][t]={'choice':choice,'points':points};S['players'][t]['score']+=points;save()
                 elif a!='state':
                     if not host:raise ValueError('Værtsadgang kræves.')
                     phase=S['phase']
                     if a=='start' and phase=='lobby':S['phase']='listen'
-                    elif a=='open' and phase=='listen':S.update(phase='open',deadline=time.time()+20)
-                    elif a=='reveal' and (phase=='closed' or (phase=='open' and len(S['answers'])==len(S['players']))):S['phase']='reveal'
-                    elif a=='board' and phase=='reveal':S['phase']='board'
-                    elif a=='next' and (phase=='board' or (phase=='reveal' and (S['index']+1)%6!=0)):
-                        if S['index']==len(Q)-1:S['phase']='finish'
-                        else:S.update(index=S['index']+1,phase='listen',answers={},deadline=0)
+                    elif a=='open' and phase=='listen':S.update(phase='open',deadline=time.time()+10)
+                    elif a=='next' and phase=='closed' and S['index']<len(Q)-1:
+                        S.update(index=S['index']+1,phase='listen',answers={},deadline=0)
+                    elif a=='reveal' and phase=='closed' and S['index']==len(Q)-1:S['phase']='reveal'
+                    elif a=='board' and phase=='reveal':S['phase']='finish'
                     elif a=='reset':S.update(index=0,phase='lobby',deadline=0,players={},answers={})
                     else:raise ValueError('Handlingen er ikke mulig nu.')
                     save()
